@@ -41,7 +41,10 @@ h1 span { display: block; white-space: nowrap; }
 .pitch { width: min(27rem, 100%); }
 .pitch p { font-size: 1.12rem; line-height: 1.5; }
 .pitch .actions { margin: 16px 0 12px; }
-.pitch .version { font-size: 1rem; opacity: .85; }
+.pitch .version { font-size: 1rem; }
+.pitch .version a { display: block; margin-top: 4px; font-weight: 700; color: var(--gold); text-underline-offset: 4px; }
+.help { scroll-margin-top: 28px; outline: 0; }
+.help h3 { font-size: 1.45rem; line-height: 1.2; margin-bottom: 10px; }
 
 /* The stadiums: panels with slanted gutters */
 .page { padding: clamp(56px, 8vw, 120px) var(--side) 0; }
@@ -113,5 +116,6 @@ footer a { margin-right: 20px; font-weight: 700; }
   .keys { padding: 26px var(--side) calc(var(--slant) + 40px); }
   dl div { grid-template-columns: 8.6em 1fr; }
 }
-@media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
 @media (min-width: 1500px) { .intro { grid-template-columns: auto minmax(0, 32rem); } .pitch { width: 100%; } }
