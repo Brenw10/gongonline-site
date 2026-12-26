@@ -1,0 +1,31 @@
+{
+ "version": "0.27.3",
+ "size": 208956460,
+ "parts": [
+  {
+   "name": "part1",
+   "size": 45000000,
+   "sha256": "97e74c434c7751ec4a6c991407fae48c1cf448f42e73dfcec834b3c7df1e1732"
+  },
+  {
+   "name": "part2",
+   "size": 45000000,
+   "sha256": "b03403777591a4fe16c652c9bf8bbebc29ec6fddc0a729fbc67c51c2be3cc378"
+  },
+  {
+   "name": "part3",
+   "size": 45000000,
+   "sha256": "a3d4136b9ae77fe5c23004390082ac2b6bb7ad8e3705623aad057af556060a56"
+  },
+  {
+   "name": "part4",
+   "size": 45000000,
+   "sha256": "1df7ec3bdc7ff72017e146383e3303e1e12c707d2ffec00ae017701296afb2e6"
+  },
+  {
+   "name": "part5",
+   "size": 28956460,
+   "sha256": "ac13fdc953abe458f302119aa93bd6a6ec0d16a38af04e4de50eb317f992b1b9"
+  }
+ ]
+}
