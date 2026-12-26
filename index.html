@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gong Online: servidor privado, grátis e tudo liberado</title>
+<meta name="description" content="Servidor privado de Gong Online. Futebol de anime com chutes de fogo, 8 estádios, clubes e tudo liberado de graça. Baixe e jogue com a galera do Discord.">
+<meta property="og:title" content="Gong Online está de volta">
+<meta property="og:description" content="Servidor privado, grátis e com tudo liberado.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brenw10.github.io/gongonline-site/img/share.jpg">
+<meta property="og:url" content="https://brenw10.github.io/gongonline-site/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1a5c">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#baixar">Pular para o download</a>
+
+<header class="hero">
+  <div class="film">
+    <video id="film" src="video/goal.mp4" poster="img/goal.webp" muted loop playsinline autoplay aria-label="Jogador do Gong Online conduz a bola com um adversário na cola, chuta e faz o gol"></video>
+  </div>
+  <button id="pause" type="button" aria-pressed="false">Pausar vídeo</button>
+  <div class="intro" id="baixar">
+    <h1><span>O Gong Online</span> <span>está de volta</span></h1>
+    <div class="pitch">
+      <p>Futebol de anime num servidor privado, grátis e com tudo liberado. Ninguém paga pra ganhar.</p>
+      <div class="actions">
+        <button class="button main js-download" type="button"><span>Baixar o jogo</span><small></small></button>
+        <a class="button" href="https://discord.gg/zMPUQffUY">Entrar no Discord</a>
+      </div>
+      <p class="version">Grátis, para Windows.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page" aria-labelledby="stadiums">
+    <h2 id="stadiums">Oito estádios, e nenhum é normal</h2>
+    <div class="panels">
+      <figure class="p1"><img src="img/downtown.webp" width="1600" height="900" alt="Partida à noite numa avenida cheia de letreiros"><figcaption>Bola na avenida, no meio da noite</figcaption></figure>
+      <figure class="p2"><img src="img/shaolin.webp" width="1600" height="900" loading="lazy" alt="Partida no pátio de um templo"><figcaption>No pátio do templo Shaolin</figcaption></figure>
+      <figure class="p3"><img src="img/beach.webp" width="1600" height="900" loading="lazy" alt="Jogador mira o chute com a seta verde na praia"><figcaption>Segura, mira e solta</figcaption></figure>
+      <figure class="p4"><img src="img/seoul.webp" width="1600" height="900" loading="lazy" alt="Bola deixa um rastro vermelho numa partida em Seul"><figcaption>Em Seul, desviando do skatista</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="team" aria-labelledby="team">
+    <img src="img/team.webp" width="1088" height="232" loading="lazy" alt="Dois times de três jogadores e os goleiros lado a lado">
+    <div class="two">
+      <div>
+        <h2 id="team">Junta a galera, os bots completam</h2>
+        <p>Abra uma sala, escolha o tamanho dos times e aperte Start. Faltou gente? Coloque bots. Dá também pra criar clube, conversar no chat e treinar sozinho.</p>
+      </div>
+      <div>
+        <h2>Tudo é seu no primeiro login</h2>
+        <p>Todas as habilidades, roupas, emblemas e itens, com nível e atributos no máximo. Não tem nada pra comprar, então ganha quem joga melhor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="look">
+    <img src="img/clothes.webp" width="1024" height="768" loading="lazy" alt="Tela de roupas com uma personagem de orelhas de coelho">
+    <div class="keys" id="controles">
+      <h2>Aprenda em um minuto</h2>
+      <dl>
+        <div><dt>Botão esquerdo</dt><dd>Andar</dd></div>
+        <div><dt>Botão direito</dt><dd>Chutar. Segure pra sair mais forte e mais alto</dd></div>
+        <div><dt><kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd></dt><dd>Habilidades</dd></div>
+        <div><dt><kbd>V</kbd></dt><dd>Ultra</dd></div>
+        <div><dt><kbd>Espaço</kbd></dt><dd>Chute automático</dd></div>
+        <div><dt><kbd>Alt</kbd></dt><dd>Passe automático</dd></div>
+        <div><dt><kbd>Ctrl</kbd></dt><dd>Usar item</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="install" aria-labelledby="install">
+    <h2 id="install">Como instalar</h2>
+    <div class="two">
+      <ol>
+        <li><b>Baixe</b> o zip e espere terminar.</li>
+        <li>Clique nele com o botão direito e escolha <b>Extrair tudo</b>. Não abra o jogo de dentro do zip.</li>
+        <li>Abra a pasta <b>GongOnline</b> que apareceu e rode o <b>GongOnline.exe</b>.</li>
+        <li><b>Crie sua conta</b> com email e senha, e jogue.</li>
+      </ol>
+      <div class="help">
+        <details>
+          <summary>“O Windows protegeu o computador” (tela azul)</summary>
+          <p>Aparece porque o programa é novo e não tem assinatura digital. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Faça isso só com o arquivo baixado desta página.</p>
+        </details>
+        <details>
+          <summary>“O controle inteligente de aplicativos bloqueou este aplicativo”</summary>
+          <p>Essa proteção do Windows 11 não deixa liberar um programa só. Para jogar, é preciso desligá-la, e isso vale para o computador inteiro:</p>
+          <ol class="steps">
+            <li>Atualize o Windows. Nas versões mais novas dá para ligar a proteção de novo depois; nas antigas, talvez não.</li>
+            <li>Abra <b>Segurança do Windows</b> e entre em <b>Controle de aplicativos e do navegador</b>.</li>
+            <li>Abra as configurações do <b>Controle Inteligente de Aplicativos</b> e escolha <b>Desativado</b>.</li>
+          </ol>
+          <p>O antivírus continua ligado, não mexa nele.</p>
+        </details>
+        <details>
+          <summary>O jogo fecha ao abrir ou aparece “could not read”</summary>
+          <p>Faltou algum arquivo. Apague a pasta, extraia o zip de novo e espere até o fim. Se acontecer outra vez, abra <b>Segurança do Windows</b>, <b>Proteção contra vírus e ameaças</b>, <b>Histórico de proteção</b>: se um arquivo do jogo estiver lá, escolha <b>Restaurar</b> e abra o jogo de novo. Não precisa desligar o antivírus.</p>
+        </details>
+        <details>
+          <summary>A tela de login pede para atualizar</summary>
+          <p>Sua versão é diferente da do servidor. Baixe o zip de novo nesta página, extraia numa pasta nova e apague a antiga. Sua conta e seu personagem ficam no servidor, nada se perde.</p>
+        </details>
+        <details>
+          <summary>O download parou no meio</summary>
+          <p>Clique em <b>Baixar o jogo</b> outra vez e deixe a página aberta até aparecer “Pronto!”. São cerca de 210 MB.</p>
+        </details>
+        <details>
+          <summary>Roda no meu computador?</summary>
+          <p>É um jogo leve, de 2008, para Windows. Não tem versão para celular nem para Mac.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><a href="https://www.instagram.com/gongonlinegame/">Instagram</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
