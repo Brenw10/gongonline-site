@@ -1,6 +1,6 @@
 // ---- Download ----
 // GitHub refuses files over 100 MB, so the zip is stored in parts: they are fetched, checked and joined here.
-const FOLDER = new URL('download/', location.protocol === 'file:' ? 'https://brenw10.github.io/gongonline-site/' : document.baseURI)
+const FOLDER = new URL('download/', location.protocol === 'file:' ? 'https://gongonline.com.br/' : document.baseURI)
 const buttons = [...document.querySelectorAll('.js-download')]
 let game, busy = false
 
