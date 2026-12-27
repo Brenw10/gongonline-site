@@ -70,6 +70,9 @@ h1 span { display: block; white-space: nowrap; }
 .team .two { padding: clamp(36px, 5vw, 72px) var(--side) 0; }
 .team p { margin-top: 16px; max-width: 34em; }
 
+.about { padding-bottom: calc(var(--slant) + clamp(20px, 3vw, 44px)); }
+.about .two { margin-top: clamp(18px, 2vw, 28px); gap: 18px clamp(36px, 7vw, 120px); }
+
 .look { margin-top: calc(14px - var(--slant)); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); background: var(--gold); clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%); }
 .look > img { height: 100%; object-fit: cover; object-position: 0 0; clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%); }
 .keys { padding: calc(var(--slant) + 44px) var(--side) calc(var(--slant) + 44px) clamp(20px, 3vw, 48px); align-self: center; }
