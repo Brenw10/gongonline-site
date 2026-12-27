@@ -1,6 +1,6 @@
 {
- "version": "0.30.6",
- "size": 208989232,
+ "version": "0.31.4",
+ "size": 208989236,
  "parts": [
   {
    "name": "part1",
@@ -24,8 +24,8 @@
   },
   {
    "name": "part5",
-   "size": 28989232,
-   "sha256": "f920e372c6e038eb63678c1db26d70c5aa3019583aaee0f9e992f3e5ff77892a"
+   "size": 28989236,
+   "sha256": "35a6ea3f3dc5dbcd310f9cabbd7f2f1396bc8bf9ce9c7715bb96ffca2e2a975e"
   }
  ]
 }
